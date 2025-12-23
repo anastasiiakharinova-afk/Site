@@ -1,0 +1,390 @@
+*
+  box-sizing: border-box
+    
+.burger 
+  display: none
+  flex-direction: column
+  gap: 6px
+  background: none
+  border: none
+  cursor: pointer
+
+
+.burger span 
+  width: 30px
+  height: 3px
+  background: #fff
+  transition: 0.3s
+
+
+.burger.active span:nth-child(1) 
+  transform: rotate(45deg) translate(6px, 6px)
+
+.burger.active span:nth-child(2) 
+  opacity: 0
+
+.burger.active span:nth-child(3) 
+  transform: rotate(-45deg) translate(6px, -6px)
+
+
+.hero
+  min-height: 100vh
+  background-image: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)), url("../img/bg2.png")
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+  color: #fff
+  display: flex
+  flex-direction: column
+  font-family: Jost, Averta CY
+  
+
+  img
+    width: 100%
+    height: 100%
+    object-fit: contain
+    display: block
+
+  &__header
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding: 0 40px
+    height: 150px
+    background-color: rgba(0, 0, 0, 0.3)
+
+
+  &__logo
+    display: flex
+    align-items: center
+    gap: 16px
+
+  &__logo-icon
+    width: 150px
+    height: 150px
+    border-radius: 50%
+    display: flex
+    align-items: center
+    justify-content: center
+
+  &__actions
+    display: flex
+    gap: 70px
+
+  &__icon
+    width: 50px
+    height: 50px
+    border-radius: 4px
+    display: flex
+    align-items: center
+    justify-content: center
+
+  &__content
+    position: relative
+    flex-direction: column
+    margin-top: 60px
+    padding-left: 80px
+
+  &__title
+    font-size: 66px
+    font-weight: 800
+    margin-bottom: 32px
+
+  &__buttons
+    display: flex
+    gap: 16px
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.85))
+
+
+  &__btn
+    padding: 14px 32px
+    font-size: 20px
+    text-decoration: none
+    border-radius: 4px
+    display: inline-flex
+    align-items: center
+    justify-content: center
+
+    &--light
+      background: #ffffff
+      color: #2f4f3f
+    &--light:hover
+      background: #2f4f3f
+      color: #ffffff
+      border: 2px solid #2f4f3f
+
+    &--dark
+      background: #2f6b4f
+      color: #ffffff
+    &--dark:hover
+      background: #ffffff
+      color: #2f4f3f
+      border: 2px solid #2f4f3f
+
+
+.sports
+  margin-top: 90px
+  margin-bottom: 90px
+  padding: 40px
+  display: flex
+  justify-content: center
+  font-family: Jost, Averta CY
+
+  &__grid
+    display: flex
+    flex-wrap: wrap
+    justify-content: center
+    gap: 16px
+    max-width: 100%
+
+
+
+
+
+
+.sports-card
+  position: relative
+  width: 500px
+  height: 496px
+  overflow: hidden
+  text-decoration: none
+  color: #fff
+  display: flex
+  align-items: center
+  justify-content: center
+  &:hover
+    width: 515px
+    height: 510px
+    
+
+  &__image
+    position: absolute
+    inset: 0
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+  &__title
+    position: relative
+    z-index: 1
+    margin-top: 16px
+    font-size: 48px
+    font-weight: 500
+    text-align: center
+    justify-self: center
+
+  &::after
+    content: ""
+    position: absolute
+    inset: 0
+    background: rgba(0, 0, 0, 0.3)
+
+
+.footer
+  background: #F8F8F8
+  padding: 40px 0
+  font-family: Arial, sans-serif
+  color: #000
+
+  &__container
+    max-width: 1200px
+    margin: 0 auto
+    padding: 0 20px
+    display: flex
+    justify-content: space-between
+    align-items: center
+
+  &__left
+    display: flex
+    flex-direction: column
+    gap: 30px
+
+  &__logo
+    max-width: 220px
+
+  &__socials
+    display: flex
+    gap: 15px
+    margin-left: 45px
+
+  &__social img
+    width: 28px
+    height: 28px
+
+  &__right
+    display: flex
+    gap: 60px
+    align-items: flex-start
+
+  &__contacts
+    display: flex
+    flex-direction: column
+    gap: 10px
+    font-size: 14px
+
+  &__title
+    text-transform: uppercase
+    font-weight: bold
+    margin-bottom: 10px
+
+  &__phone
+    color: #000
+    text-decoration: none
+
+  &__address
+    margin: 10px 0
+    line-height: 1.4
+
+  &__email
+    color: #000
+    text-decoration: none
+
+  &__group-logo
+    max-width: 200px
+
+
+
+
+
+@media (max-width: 1024px)
+  .hero
+    &__header
+      padding: 0 24px
+      height: 120px
+
+    &__logo-icon
+      width: 110px
+      height: 110px
+    &__actions
+      gap: 40px
+
+    &__content
+      padding-left: 40px
+
+    &__title
+      font-size: 48px
+
+  
+
+  .sports-card
+    width: 420px
+    height: 420px
+
+    &__title
+      font-size: 36px
+
+  .footer
+    &__container
+      flex-direction: column
+      gap: 40px
+      align-items: center
+
+    &__right
+      gap: 40px
+
+
+
+
+@media (max-width: 768px)
+
+  .burger 
+    display: flex
+  
+
+  .hero__actions
+    display: flex
+    justify-content: end
+    gap: 20px
+    position: absolute
+    top: 90px
+    right: 0
+    background: rgba(0,0,0,0.85)
+    padding: 20px
+    width: 100%
+    align-items: flex-end
+
+  .hero__actions.active
+    display: flex
+  
+  .header 
+    flex-direction: column
+    padding: 16px
+    gap: 16px
+  .header__nav img 
+    width: 40px
+    height: 40px
+  
+
+  .hero
+    &__header
+      padding: 0 16px
+      height: 90px
+
+    &__actions
+      display: none
+
+    &__logo-icon
+      width: 80px
+      height: 80px
+    &__content
+      padding-left: 20px
+      margin-top: 40px
+
+    &__title
+      font-size: 36px
+
+    &__buttons
+      flex-direction: column
+      gap: 12px
+
+    &__btn
+      width: 200px
+      text-align: center
+
+  .sports
+    padding: 20px
+
+  .sports-card
+    width: 100%
+    height: 260px
+
+    &__title
+      font-size: 24px
+
+  .footer
+    padding: 30px 0
+    display: flex
+    align-items: center
+
+    &__container
+      flex-direction: column
+      gap: 30px
+      align-items: flex-start
+
+    &__right
+      flex-direction: column
+      gap: 30px
+
+    &__socials
+      margin-left: 0
+
+
+
+
+
+@media (max-width: 480px)
+  .hero
+    &__title
+      font-size: 28px
+
+  .sports-card
+    height: 220px
+
+    &__title
+      font-size: 20px
+
+  .footer
+    display: flex
+    align-items: center
+    &__contacts
+      font-size: 13px
